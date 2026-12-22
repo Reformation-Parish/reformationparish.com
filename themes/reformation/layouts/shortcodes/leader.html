@@ -1,0 +1,34 @@
+{{- /*
+  A portrait card for a church officer.
+
+  Usage:
+    {{< leader name="Full Name" office="Pastor" image="leadership/full-name.jpg" >}}
+
+  `image` is a path under /assets. Source photos should be 4:5 portraits.
+*/ -}}
+{{- $name := .Get "name" -}}
+{{- $office := .Get "office" -}}
+{{- $src := .Get "image" -}}
+{{- $img := resources.Get $src -}}
+{{- if not $img -}}
+  {{- errorf "leader shortcode: image %q not found in assets (%s)" $src .Position -}}
+{{- end -}}
+{{- $small := $img.Fill "400x500 Top q82" -}}
+{{- $large := $img.Fill "800x1000 Top q82" -}}
+<figure class="leader">
+  <img
+    class="leader__photo"
+    src="{{ $small.RelPermalink }}"
+    srcset="{{ $small.RelPermalink }} 400w, {{ $large.RelPermalink }} 800w"
+    sizes="(width <= 480px) 90vw, 340px"
+    alt="{{ $name }}, {{ $office }}"
+    width="{{ $small.Width }}"
+    height="{{ $small.Height }}"
+    loading="lazy"
+    decoding="async"
+  >
+  <figcaption class="leader__caption">
+    <span class="leader__office">{{ $office }}</span>
+    <span class="leader__name">{{ $name }}</span>
+  </figcaption>
+</figure>
