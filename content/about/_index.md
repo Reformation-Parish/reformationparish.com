@@ -11,6 +11,11 @@ Reformation Parish is a Mission church of the **Communion of Reformed Evangelica
 
 We recognize the Lord Jesus Christ as the only Head of the Church, and confess that all authority in heaven and on earth has been given to him (Col. 1:16).
 
+{{< leaders >}}
+{{< leader name="Grant Van Brimmer" office="Pastor" image="leadership/grant-van-brimmer.jpg" >}}
+{{< leader name="Thomas Suber" office="Ruling Elder" image="leadership/thomas-suber.jpg" >}}
+{{< /leaders >}}
+
 ## Our Mission
 
 Our mission is to proclaim the authority of Jesus over all things by living faithfully as prophets, priests, and kings in our homes and communities, calling the nations to faith in the resurrected Christ, and feasting in gathered assembly each Lord's Day through Word and Sacrament.
@@ -44,12 +49,3 @@ We hold to the Westminster Confession of Faith (1646) as a specific Reformationa
 ## Our People
 
 Reformation Parish is a covenant community — families, singles, young and old — bound together not merely by shared preferences but by the blood of Christ and the promises of the New Covenant. We are committed to catechizing our children, bearing one another's burdens, and bearing witness to our neighbors in Senoia and beyond.
-
-## Our Leadership
-
-Jesus Christ alone is the Head of the Church, and he governs his Church through office-bearers whom he appoints.
-
-{{< leaders >}}
-{{< leader name="Grant Van Brimmer" office="Pastor" image="leadership/grant-van-brimmer.jpg" >}}
-{{< leader name="Thomas Suber" office="Ruling Elder" image="leadership/thomas-suber.jpg" >}}
-{{< /leaders >}}
