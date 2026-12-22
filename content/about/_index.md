@@ -11,6 +11,8 @@ Reformation Parish is a Mission church of the **Communion of Reformed Evangelica
 
 We recognize the Lord Jesus Christ as the only Head of the Church, and confess that all authority in heaven and on earth has been given to him (Col. 1:16).
 
+## Our Leadership
+
 {{< leaders >}}
 {{< leader name="Grant Van Brimmer" office="Pastor" image="leadership/grant-van-brimmer.jpg" >}}
 {{< leader name="Thomas Suber" office="Ruling Elder" image="leadership/thomas-suber.jpg" >}}
