@@ -45,10 +45,16 @@ The minister pronounces God's blessing on the congregation as they are sent into
 
 **The Lord's Supper.** The Lord's Supper is a covenant meal in which Christ feeds his people and renews the promises of the gospel. We practice weekly communion and welcome all baptized covenant members, including baptized children who are able to eat and drink.
 
+{{< youtube id="ScPffmaFptg" title="Why Wine Is Used in Communion" >}}
+
 ## Children in Worship
 
 We believe children belong in the assembly of God's people. Families are encouraged to bring their children into worship. Children learn to worship by participating in the liturgy, hearing the Word preached, and receiving the Lord's Supper with the covenant community.
 
+{{< youtube id="sKqprEI2Jr4" title="Why Children Are in Church" >}}
+
 ## Dress
 
-Come as you are. Many of our members dress in their "Sunday best" as an act of reverence.
+Come as you are. Many of our members dress in their "Sunday best" as an act of reverence. Our minister wears a clerical collar and a white robe during worship.
+
+{{< youtube id="zwWk9V1mu-8" title="Why the Minister Wears Robes and a Collar" >}}
