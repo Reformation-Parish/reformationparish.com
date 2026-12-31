@@ -1244,6 +1244,24 @@ blockquote {
   margin-bottom: var(--sp-2);
 }
 
+.video-embed {
+  position: relative;
+  width: 100%;
+  margin: var(--sp-8) 0 var(--sp-6);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--burgundy-dark);
+  box-shadow: var(--shadow-md);
+}
+
+.video-embed__frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 
 .leaders {
   display: grid;
